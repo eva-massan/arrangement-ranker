@@ -36,3 +36,6 @@ Limitations
 - At most 20 characters in the alphabet, so that A(20,20) ≈ 2.4·10¹⁸ fits into unsigned long long.
 - ASCII characters only.
 - Numbering starts at 1. To start at 0, change FIRST_NUMBER at the top of the source file.
+
+License
+MIT
